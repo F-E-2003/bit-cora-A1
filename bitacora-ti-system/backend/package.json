@@ -1,0 +1,36 @@
+{
+  "name": "bitacora-ti-backend",
+  "version": "1.0.0",
+  "description": "API REST para el Sistema de Bitácora TI",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "bitacora",
+    "soporte",
+    "ti",
+    "express",
+    "mysql"
+  ],
+  "author": "Sistema de Bitácora TI",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.0",
+    "express-validator": "^7.2.0",
+    "mysql2": "^3.11.0",
+    "pdfmake": "^0.2.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
